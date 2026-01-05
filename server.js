@@ -4,7 +4,7 @@ const path = require("path");
 const app = express();
 
 const PORT = process.env.PORT || 3000;
-const APP_NAME = process.env.APP_NAME || "ECS UI Demo App";
+const APP_NAME = process.env.APP_NAME || "ECS UI Demo Application";
 const ENVIRONMENT = process.env.ENVIRONMENT || "dev";
 
 // In-memory demo data
