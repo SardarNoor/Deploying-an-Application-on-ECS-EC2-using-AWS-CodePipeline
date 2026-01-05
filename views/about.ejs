@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>About - <%= appName %></title>
+  <link rel="stylesheet" href="/public/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>About</h1>
+        <p class="sub"><%= appName %> • Environment: <b><%= environment %></b></p>
+      </div>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/metrics">Metrics</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>Purpose</h2>
+      <p>
+        This app is designed for demonstrating CI/CD to ECS (EC2 launch type) using CodePipeline + CodeBuild,
+        with an ALB in front and a health check at <code>/health</code>.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
