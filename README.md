@@ -1,6 +1,3 @@
-
-# CI/CD Deployment of a Containerized Application on AWS ECS (EC2)
-
 This repository contains an end-to-end implementation of a **CI/CD pipeline** for deploying a **containerized Node.js application** on **Amazon ECS (EC2 launch type)** using **AWS-native services**.  
 The project demonstrates a production-oriented DevOps workflow covering build automation, image management, secure deployments, and load-balanced application access.
 
@@ -132,8 +129,3 @@ This repository represents a complete, production-style CI/CD implementation on 
 It showcases practical DevOps skills, real-world troubleshooting, and a strong understanding of AWS container-based deployment patterns.
 
 ---
-
-```
-
----
-
